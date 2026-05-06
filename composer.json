@@ -1,0 +1,27 @@
+{
+  "name": "zpm-packages/server-access-laravel",
+  "description": "Laravel integration layer for database-backed and direct-mode server access management on top of zpm-packages/server-access.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/console": "^11.0|^12.0|^13.0",
+    "illuminate/database": "^11.0|^12.0|^13.0",
+    "illuminate/support": "^11.0|^12.0|^13.0",
+    "zpm-packages/server-access": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ZPMPackages\\LaravelSshManagement\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "ZPMPackages\\LaravelSshManagement\\LaravelSshManagementServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
